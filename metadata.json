@@ -1,0 +1,7 @@
+{
+  "name": "Sales Coach AI",
+  "description": "A sales coaching intelligence platform that analyzes sales calls from audio files or microphone input, providing diarized transcripts, sentiment analysis, and actionable coaching feedback.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
